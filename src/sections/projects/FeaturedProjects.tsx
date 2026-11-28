@@ -2,6 +2,7 @@ import Container from "@/components/layout/Container";
 import SectionTitle from "@/components/ui/SectionTitle";
 import ProjectCard from "./ProjectCard";
 import { getFeaturedProjects } from "@/lib/projects";
+import { Link } from "react-router-dom";
 
 export default function FeaturedProjects() {
   const featuredProjects = getFeaturedProjects();
@@ -24,6 +25,15 @@ export default function FeaturedProjects() {
               project={project}
             />
           ))}
+        </div>
+
+        <div className="mt-12 text-center">
+          <Link
+            to="/projects"
+            className="inline-flex rounded-lg border border-neutral-700 px-5 py-3 text-sm font-medium transition-colors hover:bg-neutral-800"
+          >
+            Browse all projects
+          </Link>
         </div>
       </Container>
     </section>

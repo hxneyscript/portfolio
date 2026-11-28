@@ -1,8 +1,11 @@
+import { useLocation } from "react-router-dom";
 import Container from "@/components/layout/Container";
 import { navigation } from "@/constants/navigation";
 import { profile } from "@/data/profile";
 
 export default function Navbar() {
+  const { pathname } = useLocation();
+
   return (
     <header className="py-6">
       <Container>
@@ -18,7 +21,7 @@ export default function Navbar() {
             {navigation.map((item) => (
               <a
                 key={item.label}
-                href={item.href}
+                href={pathname === "/" ? item.href : `/${item.href}`}
                 className="text-sm font-medium text-neutral-400 transition-colors hover:text-white"
               >
                 {item.label}

@@ -1,6 +1,7 @@
 import { useParams } from "react-router-dom";
 import Container from "@/components/layout/Container";
 import { getProjectById } from "@/lib/projects";
+import Navbar from "@/sections/navbar";
 
 export default function ProjectPage() {
   const { id } = useParams();
@@ -9,41 +10,62 @@ export default function ProjectPage() {
 
   if (!project) {
     return (
-      <Container>
+      <>
+        <Navbar />
         <main className="py-20">
-          <h1 className="text-4xl font-bold">Project not found</h1>
+          <Container>
+            <h1 className="text-4xl font-bold">Project not found</h1>
+            <p className="mt-4 text-neutral-400">
+              This project may have been removed or the link may be incorrect.
+            </p>
+            <a
+              href="/#projects"
+              className="mt-8 inline-flex rounded-lg border border-neutral-700 px-5 py-3 transition-colors hover:bg-neutral-800"
+            >
+              Back to projects
+            </a>
+          </Container>
         </main>
-      </Container>
+      </>
     );
   }
 
   return (
-    <main className="py-20">
-      <Container>
-        <img
-          src={project.image}
-          alt={project.title}
-          className="h-96 w-full rounded-2xl object-cover"
-        />
+    <>
+      <Navbar />
+      <main className="py-20">
+        <Container>
+          <a
+            href="/#projects"
+            className="inline-flex text-sm text-neutral-400 transition-colors hover:text-white"
+          >
+            ← Back to projects
+          </a>
 
-        <h1 className="mt-10 text-5xl font-bold tracking-tight">
-          {project.title}
-        </h1>
+          <img
+            src={project.image}
+            alt={project.title}
+            className="mt-6 h-96 w-full rounded-2xl object-cover"
+          />
 
-        <p className="mt-6 max-w-3xl text-lg leading-8 text-neutral-400">
-          {project.description}
-        </p>
+          <h1 className="mt-10 text-5xl font-bold tracking-tight">
+            {project.title}
+          </h1>
 
-        <div className="mt-10 flex flex-wrap gap-3">
-          {project.technologies.map((technology) => (
-            <span
-              key={technology}
-              className="rounded-md bg-neutral-800 px-3 py-2 text-sm font-medium"
-            >
-              {technology}
-            </span>
-          ))}
-        </div>
+          <p className="mt-6 max-w-3xl text-lg leading-8 text-neutral-400">
+            {project.description}
+          </p>
+
+          <div className="mt-10 flex flex-wrap gap-3">
+            {project.technologies.map((technology) => (
+              <span
+                key={technology}
+                className="rounded-md bg-neutral-800 px-3 py-2 text-sm font-medium"
+              >
+                {technology}
+              </span>
+            ))}
+          </div>
 
         <section className="mt-10">
           <h2 className="text-2xl font-bold">Available versions</h2>
@@ -69,6 +91,13 @@ export default function ProjectPage() {
               ),
             )}
           </div>
+        </section>
+
+        <section className="mt-16">
+          <h2 className="text-2xl font-bold">Overview</h2>
+          <p className="mt-6 max-w-3xl leading-8 text-neutral-400">
+            {project.overview}
+          </p>
         </section>
 
         <div className="mt-10 flex items-center gap-8 text-neutral-500">
@@ -130,7 +159,8 @@ export default function ProjectPage() {
             </a>
           )}
         </div>
-      </Container>
-    </main>
+        </Container>
+      </main>
+    </>
   );
 }

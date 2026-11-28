@@ -17,24 +17,15 @@ The current content is still an initial draft. The site also retains some starte
 - I want to revisit the visual design, scroll animations, and interactive presentation after the core content and navigation are in place.
 - I write project documentation and explanatory code comments in English, using my own voice to explain why I chose an approach.
 
-## Sprint 0 — Define the portfolio content
-
-- [ ] Decide who I want the portfolio to speak to first, such as recruiters, collaborators, or potential clients, and tune the content for that audience.
-- [ ] Confirm whether the published site will be English-only or whether I want Portuguese and English versions.
-- [ ] Write and proofread my name, role/headline, introduction, About section, location, and contact copy.
-- [ ] Choose which projects should be featured and gather accurate descriptions, technologies, dates, status, screenshots, and working links for each one.
-- [ ] Decide which platform labels I will use consistently, for example Web, Android, and iOS, and add a separate platform entry when links differ.
-- [ ] Decide whether project details should use one consistent story structure or allow optional sections for different project types.
-
 ## Sprint 1 — Finish the core experience
 
 - [ ] Replace the starter page metadata in `index.html` with the portfolio title, description, theme color, and final favicon.
-- [ ] Make the Contact action in the hero a real link to the Contact section.
-- [ ] Make navigation work from both the landing page and project detail pages. On a detail page, section links should return to the matching section on the home page.
-- [ ] Show consistent site navigation on project detail pages and provide an obvious way back to the project list.
-- [ ] Present the project's `overview` field; it is currently stored in the data but not shown on the detail page.
-- [ ] Decide how visitors reach non-featured projects. Add a complete projects listing if I want all projects browseable, rather than only showing featured entries on the home page.
-- [ ] Improve the not-found experience with navigation back to the portfolio.
+- [x] Make the Contact action in the hero a real link to the Contact section.
+- [x] Make navigation work from both the landing page and project detail pages. On a detail page, section links should return to the matching section on the home page.
+- [x] Show consistent site navigation on project detail pages and provide an obvious way back to the project list.
+- [x] Present the project's `overview` field on the detail page.
+- [x] Make every project reachable, including non-featured entries, with a complete listing linked from the home page.
+- [x] Improve the not-found experience with navigation back to the portfolio, including a page for unknown routes.
 - [ ] Add a useful empty state when there are no featured projects to show.
 - [ ] Align the GitHub, live demo, and per-platform links so the same destination is not stored or displayed twice.
 - [ ] Review button and link semantics and make sure every visible action has a clear purpose.
