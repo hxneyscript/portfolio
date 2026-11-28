@@ -12,8 +12,4 @@ I keep each project in its own folder so I can add or remove work without changi
 
 The catalog discovers every `project.json` automatically, so I don't need to edit a central list when I add a project. To remove one from the portfolio, I delete its data folder and its matching folder under `public/projects/`.
 
-## Ideas for a later phase
-
-- [ ] Refresh the visual style and how I present projects.
-- [ ] Explore scroll-triggered animations and interactive project details.
-- [ ] Respect reduced-motion preferences when I add animations.
+I track the broader development plan, including the visual refresh and future scroll animations, in [ROADMAP.md](ROADMAP.md).
