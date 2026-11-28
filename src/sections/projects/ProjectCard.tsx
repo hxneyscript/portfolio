@@ -26,6 +26,17 @@ export default function ProjectCard({ project }: ProjectCardProps) {
           {project.shortDescription}
         </p>
 
+        <div className="mt-5 flex flex-wrap gap-2">
+          {project.platforms.map((platform) => (
+            <span
+              key={`${platform.type}-${platform.label}`}
+              className="rounded-full border border-neutral-700 px-3 py-1 text-xs font-medium text-neutral-300"
+            >
+              {platform.label}
+            </span>
+          ))}
+        </div>
+
         <div className="mt-6 flex flex-wrap gap-2">
           {project.technologies.map((technology) => (
             <span

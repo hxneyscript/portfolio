@@ -7,7 +7,9 @@ export interface Project {
 
   technologies: string[];
 
-  githubUrl: string;
+  platforms: ProjectPlatform[];
+
+  githubUrl?: string;
   liveUrl?: string;
 
   image: string;
@@ -17,4 +19,18 @@ export interface Project {
   completed: boolean;
 
   year: number;
+
+  overview: string;
+
+  objectives: string[];
+
+  challenges: string[];
+
+  lessons: string[];
+}
+
+export interface ProjectPlatform {
+  type: "web" | "mobile";
+  label: string;
+  url?: string;
 }

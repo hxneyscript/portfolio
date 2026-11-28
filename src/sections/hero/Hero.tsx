@@ -4,9 +4,9 @@ import HeroContent from "./HeroContent";
 
 export default function Hero() {
   return (
-    <section className="min-h-[80vh] flex items-center">
+    <section className="flex min-h-[80vh] items-center">
       <Container>
-        <div className="max-w-3xl">
+        <div className="mx-auto flex max-w-3xl flex-col items-center text-center">
           <HeroContent />
           <HeroActions />
         </div>

@@ -1,0 +1,32 @@
+{
+  "id": "attendance-management-system",
+  "title": "Attendance Management System",
+  "shortDescription": "A web application developed to manage student attendance.",
+  "description": "A complete attendance management platform built as a first-year academic project using Yii2, PHP, React and MySQL.",
+  "technologies": ["PHP", "Yii2", "React", "MySQL", "Bootstrap"],
+  "platforms": [
+    { "type": "web", "label": "Web" }
+  ],
+  "githubUrl": "",
+  "liveUrl": "",
+  "image": "/projects/attendance-management-system/preview.png",
+  "featured": true,
+  "completed": false,
+  "year": 2026,
+  "overview": "A web platform developed to simplify attendance management for teachers and students.",
+  "objectives": [
+    "Create a complete CRUD application.",
+    "Implement authentication and role management.",
+    "Provide an intuitive interface for attendance tracking."
+  ],
+  "challenges": [
+    "Designing a scalable database structure.",
+    "Managing user permissions correctly.",
+    "Building a clear and responsive interface."
+  ],
+  "lessons": [
+    "Improved my understanding of MVC architecture.",
+    "Learned how to structure larger applications.",
+    "Gained experience working with Yii2 and MySQL."
+  ]
+}

@@ -45,11 +45,67 @@ export default function ProjectPage() {
           ))}
         </div>
 
+        <section className="mt-10">
+          <h2 className="text-2xl font-bold">Available versions</h2>
+          <div className="mt-4 flex flex-wrap gap-3">
+            {project.platforms.map((platform) =>
+              platform.url ? (
+                <a
+                  key={`${platform.type}-${platform.label}`}
+                  href={platform.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="rounded-full border border-neutral-700 px-4 py-2 text-sm transition-colors hover:bg-neutral-800"
+                >
+                  {platform.label}
+                </a>
+              ) : (
+                <span
+                  key={`${platform.type}-${platform.label}`}
+                  className="rounded-full border border-neutral-700 px-4 py-2 text-sm text-neutral-300"
+                >
+                  {platform.label}
+                </span>
+              ),
+            )}
+          </div>
+        </section>
+
         <div className="mt-10 flex items-center gap-8 text-neutral-500">
           <span>📅 {project.year}</span>
 
           <span>{project.completed ? "✅ Completed" : "🚧 In Progress"}</span>
         </div>
+
+        <section className="mt-16">
+          <h2 className="text-2xl font-bold">Objectives</h2>
+
+          <ul className="mt-6 list-disc space-y-3 pl-6 text-neutral-400">
+            {project.objectives.map((objective) => (
+              <li key={objective}>{objective}</li>
+            ))}
+          </ul>
+        </section>
+
+        <section className="mt-16">
+          <h2 className="text-2xl font-bold">Challenges</h2>
+
+          <ul className="mt-6 list-disc space-y-3 pl-6 text-neutral-400">
+            {project.challenges.map((challenge) => (
+              <li key={challenge}>{challenge}</li>
+            ))}
+          </ul>
+        </section>
+
+        <section className="mt-16">
+          <h2 className="text-2xl font-bold">What I Learned</h2>
+
+          <ul className="mt-6 list-disc space-y-3 pl-6 text-neutral-400">
+            {project.lessons.map((lesson) => (
+              <li key={lesson}>{lesson}</li>
+            ))}
+          </ul>
+        </section>
 
         <div className="mt-10 flex gap-4">
           {project.githubUrl && (

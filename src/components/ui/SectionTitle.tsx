@@ -8,7 +8,7 @@ export default function SectionTitle({
   description,
 }: SectionTitleProps) {
   return (
-    <div className="max-w-2xl">
+    <div className="mx-auto max-w-3xl text-center">
       <h2 className="text-4xl font-bold tracking-tight">
         {title}
       </h2>
